@@ -1,0 +1,38 @@
+body {
+  padding: 20px;
+}
+img {
+  /* padding: 300px; */
+  height: 320px;
+  width: 300px;
+  /* margin:2px ; */
+}
+
+.fullcontent {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.para:hover {
+  color: brown;
+}
+
+.card {
+  background-color: rgb(117, 115, 115);
+  max-width: 300px;
+  border-radius: 20px;
+
+  overflow: hidden;
+}
+
+.card p {
+  padding: 15px;
+  line-height: 1.6;
+  transition: all 0.5s ease;
+}
+
+.card p:hover {
+  transform: scale(1.06);
+  background-color: rgb(46, 44, 44);
+}

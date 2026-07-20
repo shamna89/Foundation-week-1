@@ -1,0 +1,22 @@
+.outer {
+  background-color: rgb(156, 125, 88);
+  width: fit-content;
+  height: 200px;
+  padding: 20px;
+  box-shadow: 10px 10px #000;
+}
+.inner {
+  background-color: rgb(224, 202, 59);
+  width: fit-content;
+  height: 150px;
+  padding: 30px;
+  box-shadow: 10px 10px #131010;
+}
+.inner2 {
+  background-color:rgb(89, 172, 90);
+  width: fit-content;
+  height: 170px;
+  padding:30px;
+box-shadow: 10px 10px #130f0f;
+  
+}

@@ -1,0 +1,20 @@
+.container {
+  background-color: rgb(171, 228, 37);
+  /* justify-content: space-evenly; */
+  display: flex;
+    flex-direction: row;
+  /* border: 1px solid black;/ */
+}
+.item {
+  background-color:brown;
+  border: 1px solid rgb(240, 238, 238);
+  /* column-gap: 1px; */
+  padding: 90px;
+  /* height: 80px; */
+  /* flex-grow: 5px; */
+  /* width:  300px; */
+  color: rgb(215, 232, 232);
+  font-size: 25px;
+  flex-grow: 1;
+  
+}

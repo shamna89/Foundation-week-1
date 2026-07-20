@@ -1,0 +1,41 @@
+.container {
+  display: flex;
+  justify-content: center;
+  height: 500px;
+  width: 600px;
+  gap: 10px 30px;
+}
+
+.items {
+  color: bisque;
+  border: 5px solid brown;
+  display: inline-block;
+  padding: 150px;
+  background: red;
+  row-gap: 10px;
+  margin: 10px;
+}
+.container2 {
+  display: flex;
+  justify-content: center;
+  height: 500px;
+  width: 600px;
+  gap: 10px 30px;
+}
+img {
+  height: 300px;
+  width: 400px;
+  padding-bottom: 100px;
+}
+.itemsimg {
+  color: bisque;
+  border: 5px solid brown;
+  display: inline-block;
+  padding: 150px;
+  background: red;
+  row-gap: 10px;
+  margin: 10px;
+  display: flex;
+  align-items: end;
+ padding: auto;
+}

@@ -1,0 +1,27 @@
+p { 
+    background-color: rgb(4, 4, 28);
+    color: white;
+    padding: 15px;
+    width: fit-content;
+    text-align: center;
+}
+.b {
+  color: blanchedalmond;
+  font-size: xx-large;
+}
+#f {
+  color: orange;
+}
+h1{
+  border-style: solid;
+  text-align: center;
+  color: black;
+  background-color: brown;
+  
+}
+p{
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+img{
+  text-align: center;
+}
